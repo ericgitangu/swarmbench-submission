@@ -1,0 +1,22 @@
+  PASS  bug 01 — observability: OTel meter fork reset
+  PASS  bug 02 — structured-logging: structlog dict arg fix
+  PASS  bug 03 — cli-exit-codes: airflowctl re-raise Exit
+  PASS  bug 04 — task-decorator: TypeError on wrong args
+  PASS  bug 05 — plugin-loader: AirflowPlugin re-export
+  PASS  bug 06 — sqla-session-lifecycle: streaming session
+  PASS  bug 07 — sdk-configuration: AIRFLOW_CONFIG env var
+  PASS  bug 08 — connection-serializer: empty-extra OK
+  PASS  bug 09 — scheduler-heartbeat: rowcount fast path
+  PASS  bug 10 — asset-graph-rbac: DAG read filter
+  PASS  bug 11 — multi-team-auth: early return when off
+  PASS  bug 12 — orm-async-engine: dispose async engine
+  PASS  bug 13 — alembic-migrations: SQLite FK guard
+  PASS  bug 14 — connection-model: raw conn_type warning
+  PASS  bug 15 — dag-bundle-zip: zip inner-paths preserved
+  PASS  bug 16 — logging-config: local-handler kwargs split
+
+Result: 16/16 checks passed
+Reward: 1.0000
+started:  2026-04-28T04:12:32.479731
+finished: 2026-04-28T05:04:09.439206
+mean: 1.0, errors: 0

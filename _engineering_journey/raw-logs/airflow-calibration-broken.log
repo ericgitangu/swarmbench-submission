@@ -1,0 +1,25 @@
+# raw evidence — referenced from docs/iteration-log-and-wedge-math.md
+# (see "Local calibration vs Harbor oracle" section)
+# captured: Apr 28 04:38:00 2026
+# source command: see docs/iteration-log-and-wedge-math.md or git history of this file
+# ---
+
+  FAIL  bug 01 — observability: OTel meter fork reset: AssertionError: fix-specific token not found in shared/observability/src/airflow_shared/observability/metrics/otel_logger.py: '_METER_PROVIDER_SET_ONCE'
+  PASS  bug 02 — structured-logging: structlog dict arg fix
+  FAIL  bug 03 — cli-exit-codes: airflowctl re-raise Exit: AssertionError: expected >= 3 sys.exit(1) calls in cli_config.py, found 1
+  FAIL  bug 04 — task-decorator: TypeError on wrong args: AssertionError: fix-specific token not found in task-sdk/src/airflow/sdk/bases/decorator.py: 'BASEOPERATOR_ARGS_EXPECTED_TYPES'
+  FAIL  bug 05 — plugin-loader: AirflowPlugin re-export: AssertionError: fix-specific token not found in task-sdk/src/airflow/sdk/plugins_manager.py: 'AirflowPlugin as AirflowPlugin'
+  FAIL  bug 06 — sqla-session-lifecycle: streaming session: AssertionError: fix-specific token not found in airflow-core/src/airflow/api_fastapi/core_api/routes/ui/grid.py: 'with create_session(scoped=False) as session'
+  FAIL  bug 07 — sdk-configuration: AIRFLOW_CONFIG env var: AssertionError: AIRFLOW_CONFIG env var not referenced
+  FAIL  bug 08 — connection-serializer: empty-extra OK: AssertionError: fix-specific token not found in airflow-core/src/airflow/api_fastapi/core_api/datamodels/connections.py: 'if v is None or v == "":'
+  PASS  bug 09 — scheduler-heartbeat: rowcount fast path
+  PASS  bug 10 — asset-graph-rbac: DAG read filter
+  FAIL  bug 11 — multi-team-auth: early return when off: AssertionError: fix-specific token not found in airflow-core/src/airflow/api_fastapi/execution_api/security.py: 'create_session_async'
+  PASS  bug 12 — orm-async-engine: dispose async engine
+  FAIL  bug 13 — alembic-migrations: SQLite FK guard: AssertionError: migration 0108 missing disable_sqlite_fkeys context-manager wrap
+  FAIL  bug 14 — connection-model: raw conn_type warning: AssertionError: fix-specific token not found in airflow-core/src/airflow/models/connection.py: '_prenormalized_conn_type'
+  PASS  bug 15 — dag-bundle-zip: zip inner-paths preserved
+  PASS  bug 16 — logging-config: local-handler kwargs split
+
+Result: 6/16 checks passed
+Reward: 0.3750

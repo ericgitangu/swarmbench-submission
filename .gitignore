@@ -1,0 +1,8 @@
+.DS_Store
+.claude/
+.claude
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
