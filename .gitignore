@@ -6,3 +6,8 @@ __pycache__/
 .venv/
 venv/
 .env
+
+# Harbor writes per-trial logs here on every run; keep them locally for analysis
+# but never commit them (Section 13 forbids them in the submission zip anyway).
+execution_logs/
+*/execution_logs/
