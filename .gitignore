@@ -1,4 +1,5 @@
 .DS_Store
+**/.DS_Store
 .claude/
 .claude
 __pycache__/
@@ -6,6 +7,10 @@ __pycache__/
 .venv/
 venv/
 .env
+
+# Private docs and drafts — not for public repo
+docs/
+publications/
 
 # Harbor writes per-trial logs here on every run; keep them locally for analysis
 # but never commit them (Section 13 forbids them in the submission zip anyway).
